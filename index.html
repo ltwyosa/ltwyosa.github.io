@@ -1,0 +1,1149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>捷德奥特曼_贝利亚之子光之继承_奥特曼系列官方视频站</title>
+<meta name="description" content="捷德奥特曼官方网站，朝仓陆与光之力量的品牌故事，汇集原创高清视频、创作者社区与精品内容，持续运营的特摄内容生态平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2a'/%3E%3Cpath d='M32 8l6 14 16 2-12 11 4 16-14-8-14 8 4-16L10 24l16-2z' fill='%23ff3d3d'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23ffe066'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0d1b2a;
+  --ink-2:#16283c;
+  --line:#20374f;
+  --red:#ff3d3d;
+  --red-dark:#c92323;
+  --gold:#ffe066;
+  --silver:#c9d6e5;
+  --paper:#f4f7fb;
+  --muted:#8fa4bb;
+  --glow:#4fa8ff;
+  --radius:14px;
+  --stick:112px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--ink);
+  color:var(--silver);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- 公告条 ---------- */
+.announce{
+  background:linear-gradient(90deg,#7a0f0f,#c92323 45%,#7a0f0f);
+  color:#fff;
+  font-size:13px;
+  letter-spacing:.02em;
+  border-bottom:1px solid rgba(255,255,255,.18);
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;padding:8px 0;flex-wrap:wrap}
+.announce .tag{
+  background:var(--gold);color:#3a2600;font-weight:700;
+  padding:1px 8px;border-radius:999px;font-size:11px;letter-spacing:.1em;flex:none;
+}
+.announce .rail{overflow:hidden;flex:1;min-width:0}
+.announce .rail span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.announce a.more{flex:none;font-weight:700;color:#ffe9a8;border-bottom:1px dashed rgba(255,233,168,.6)}
+
+/* ---------- 页头 ---------- */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(13,27,42,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:18px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand .mark{
+  width:40px;height:40px;border-radius:11px;flex:none;
+  background:radial-gradient(circle at 35% 30%,#ff6b6b,#c92323 60%,#4a0505);
+  display:grid;place-items:center;font-weight:900;color:#fff;font-size:18px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.15),0 4px 14px rgba(255,61,61,.35);
+}
+.brand b{display:block;font-size:16px;color:#fff;letter-spacing:.06em;line-height:1.2}
+.brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:.22em}
+.nav{display:flex;gap:4px;margin-left:8px;flex-wrap:wrap}
+.nav a{
+  font-size:14px;padding:6px 10px;border-radius:8px;color:#d7e2ee;white-space:nowrap;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--ink-2);color:#fff}
+.head-tools{display:flex;align-items:center;gap:10px;margin-left:auto}
+.search{position:relative;display:flex;align-items:center}
+.search input{
+  width:190px;padding:8px 12px 8px 32px;border-radius:999px;
+  border:1px solid var(--line);background:#0a1622;color:#e6eef7;font-size:13px;outline:none;
+  transition:border-color .2s,width .2s;
+}
+.search input:focus{border-color:var(--glow);width:220px}
+.search .ico{position:absolute;left:10px;font-size:13px;color:var(--muted)}
+.search-hint{
+  position:absolute;top:110%;left:0;right:0;background:#10202f;border:1px solid var(--line);
+  border-radius:10px;padding:6px;font-size:12px;color:#cfe0f0;display:none;z-index:70;
+  box-shadow:0 12px 30px rgba(0,0,0,.5);
+}
+.search-hint.on{display:block}
+.btn{
+  border:1px solid var(--line);background:var(--ink-2);color:#e6eef7;
+  padding:8px 16px;border-radius:999px;font-size:13px;font-weight:600;
+  transition:transform .15s,background .2s,border-color .2s;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(135deg,var(--red),var(--red-dark));border-color:transparent;color:#fff;box-shadow:0 6px 18px rgba(255,61,61,.28)}
+.btn.ghost{background:transparent}
+.btn.small{padding:5px 12px;font-size:12px}
+.burger{display:none;background:transparent;border:1px solid var(--line);color:#fff;border-radius:9px;padding:7px 10px;font-size:16px}
+
+/* ---------- 首屏 ---------- */
+.hero{position:relative;padding:44px 0 54px;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(700px 320px at 78% 12%,rgba(79,168,255,.20),transparent 70%),
+    radial-gradient(520px 300px at 12% 82%,rgba(255,61,61,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:40px;align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.18em;
+  color:var(--gold);border:1px solid rgba(255,224,102,.35);padding:4px 12px;border-radius:999px;
+  background:rgba(255,224,102,.07);
+}
+.hero h1{
+  font-size:clamp(34px,5.2vw,58px);line-height:1.12;margin:16px 0 14px;color:#fff;letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:var(--red);text-shadow:0 0 24px rgba(255,61,61,.45)}
+.hero .lead{font-size:16px;color:#c3d3e4;max-width:56ch;margin:0 0 14px}
+.hero .intro{font-size:14px;color:#a7bacf;max-width:58ch;margin:0 0 22px;border-left:3px solid var(--red);padding-left:14px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat{
+  background:linear-gradient(160deg,#13253a,#0e1c2b);border:1px solid var(--line);
+  border-radius:12px;padding:14px 14px 12px;
+}
+.stat b{display:block;font-size:24px;color:#fff;line-height:1.1;letter-spacing:.02em}
+.stat b i{font-style:normal;font-size:13px;color:var(--gold);margin-left:2px}
+.stat span{font-size:12px;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art .frame{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(79,168,255,.28);
+  box-shadow:0 28px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.04) inset;
+  aspect-ratio:4/5;background:#08121c;
+}
+.hero-art .frame img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-16px;bottom:22px;background:rgba(9,20,31,.92);
+  border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;gap:10px;align-items:center;
+  box-shadow:0 14px 30px rgba(0,0,0,.5);
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(255,61,61,.18);flex:none}
+.hero-badge small{display:block;font-size:11px;color:var(--muted);letter-spacing:.08em}
+.hero-badge b{display:block;font-size:13px;color:#fff}
+
+/* ---------- 通用 section ---------- */
+.section{padding:56px 0;border-top:1px solid rgba(32,55,79,.7)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.section-head h2{font-size:clamp(22px,3vw,30px);margin:0;color:#fff;letter-spacing:.02em}
+.section-head h2 span{color:var(--red)}
+.section-head p{margin:6px 0 0;font-size:13.5px;color:var(--muted);max-width:62ch}
+.eyebrow{font-size:11px;letter-spacing:.24em;color:var(--glow);margin:0 0 6px;font-weight:700}
+
+/* ---------- 焦点模块 ---------- */
+.focus-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:26px;align-items:start}
+.feature-card{
+  position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+  background:#0b1826;box-shadow:0 20px 46px rgba(0,0,0,.4);
+}
+.feature-card .pic{position:relative;aspect-ratio:16/9;overflow:hidden}
+.feature-card .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.feature-card:hover .pic img{transform:scale(1.04)}
+.play{
+  position:absolute;left:16px;bottom:16px;width:46px;height:46px;border-radius:50%;
+  background:rgba(255,61,61,.92);display:grid;place-items:center;color:#fff;font-size:16px;
+  box-shadow:0 8px 22px rgba(255,61,61,.5);
+}
+.tagline{position:absolute;top:14px;left:14px;display:flex;gap:6px;flex-wrap:wrap}
+.chip{
+  font-size:11px;padding:3px 9px;border-radius:999px;background:rgba(9,20,31,.82);
+  border:1px solid rgba(255,255,255,.16);color:#dbe8f5;letter-spacing:.04em;
+}
+.chip.red{background:rgba(255,61,61,.9);border-color:transparent;color:#fff;font-weight:700}
+.feature-body{padding:20px 22px 22px}
+.feature-body h3{margin:0 0 8px;font-size:21px;color:#fff;line-height:1.35}
+.feature-body p{margin:0 0 14px;font-size:14px;color:#a9bccf}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);align-items:center}
+.meta b{color:#d7e5f3;font-weight:600}
+.ops{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.op{
+  border:1px solid var(--line);background:#0f2032;color:#cfe0f0;border-radius:999px;
+  padding:5px 12px;font-size:12px;display:inline-flex;align-items:center;gap:6px;
+  transition:background .2s,border-color .2s,color .2s;
+}
+.op:hover{border-color:var(--glow)}
+.op.active{background:rgba(255,61,61,.16);border-color:rgba(255,61,61,.6);color:#ffd9d9}
+.op.saved{background:rgba(255,224,102,.14);border-color:rgba(255,224,102,.55);color:var(--gold)}
+
+.focus-list{display:grid;gap:12px}
+.mini{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;
+  background:#0b1826;border:1px solid var(--line);border-radius:12px;padding:10px;
+  transition:border-color .2s,transform .2s;
+}
+.mini:hover{border-color:rgba(79,168,255,.55);transform:translateY(-2px)}
+.mini .thumb{aspect-ratio:1/1;border-radius:9px;overflow:hidden}
+.mini .thumb img{width:100%;height:100%;object-fit:cover}
+.mini h4{margin:0 0 4px;font-size:14.5px;color:#fff;line-height:1.4}
+.mini p{margin:0;font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ---------- 视频列表 ---------- */
+.vlist{display:grid;gap:2px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--line)}
+.vrow{
+  display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;align-items:center;
+  background:#0b1826;padding:14px 16px;transition:background .2s;
+}
+.vrow:hover{background:#10222f}
+.vrow .idx{color:var(--glow);font-weight:800;font-size:13px;letter-spacing:.06em;text-align:center}
+.vrow .t h4{margin:0 0 3px;font-size:15px;color:#fff}
+.vrow .t p{margin:0;font-size:12.5px;color:#93a8bd}
+.vrow .t .m{font-size:11.5px;color:var(--muted);margin-top:5px;display:flex;gap:12px;flex-wrap:wrap}
+.vrow .acts{display:flex;gap:6px}
+
+/* ---------- 关键词解析 ---------- */
+.parse-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.parse-card{
+  background:linear-gradient(165deg,#122336,#0b1826);border:1px solid var(--line);
+  border-radius:14px;padding:20px 22px;
+}
+.parse-card h3{margin:0 0 10px;font-size:17px;color:#fff;display:flex;align-items:center;gap:9px}
+.parse-card h3::before{content:"";width:8px;height:8px;background:var(--red);border-radius:2px;transform:rotate(45deg);flex:none}
+.parse-card p{margin:0 0 10px;font-size:13.8px;color:#aabecf}
+.parse-card p:last-child{margin-bottom:0}
+.parse-wide{grid-column:1/-1}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.topic{
+  background:#0b1826;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,border-color .2s;
+}
+.topic:hover{transform:translateY(-3px);border-color:rgba(79,168,255,.5)}
+.topic .cover{aspect-ratio:16/10;overflow:hidden}
+.topic .cover img{width:100%;height:100%;object-fit:cover}
+.topic .tb{padding:14px 16px 16px;flex:1;display:flex;flex-direction:column}
+.topic .status{font-size:11px;letter-spacing:.1em;color:var(--gold);margin-bottom:6px}
+.topic h3{margin:0 0 6px;font-size:16px;color:#fff}
+.topic p{margin:0 0 12px;font-size:12.5px;color:#93a8bd}
+.topic ul{margin:0;padding:0;list-style:none;font-size:12.5px;color:#b9cadd;display:grid;gap:5px}
+.topic ul li{padding-left:14px;position:relative}
+.topic ul li::before{content:"›";position:absolute;left:0;color:var(--red)}
+
+/* ---------- 作者矩阵 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.author{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;
+  background:#0b1826;border:1px solid var(--line);border-radius:14px;padding:16px;
+}
+.avatar{
+  width:64px;height:64px;border-radius:14px;display:grid;place-items:center;
+  font-weight:900;font-size:22px;color:#0d1b2a;letter-spacing:-.02em;
+}
+.author h3{margin:0 0 3px;font-size:15.5px;color:#fff;cursor:pointer;display:inline-block}
+.author h3:hover{color:var(--gold)}
+.author .role{font-size:11.5px;color:var(--glow);letter-spacing:.06em;margin-bottom:6px}
+.author .nums{display:flex;gap:14px;font-size:11.5px;color:var(--muted);margin-bottom:8px;flex-wrap:wrap}
+.author .nums b{color:#dbe8f5}
+.author p{margin:0;font-size:12.5px;color:#9db2c7;line-height:1.65}
+
+/* ---------- 评价 ---------- */
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.review{
+  background:#0b1826;border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+  border-left:3px solid rgba(255,61,61,.6);
+}
+.review .who{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.review .dot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#0d1b2a;flex:none}
+.review .who b{font-size:13.5px;color:#e6eef7}
+.review .who span{font-size:11px;color:var(--muted);margin-left:auto}
+.review p{margin:0;font-size:13.2px;color:#a9bccf}
+.review.long{grid-column:1/-1}
+.stars{color:var(--gold);font-size:12px;letter-spacing:2px}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+details.faq{
+  background:#0b1826;border:1px solid var(--line);border-radius:12px;padding:0 16px;
+  transition:border-color .2s;
+}
+details.faq[open]{border-color:rgba(79,168,255,.5)}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:14px 0;font-size:14px;color:#e3edf7;font-weight:600;
+  display:flex;align-items:center;gap:10px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";margin-left:auto;color:var(--red);font-size:18px;font-weight:400}
+details.faq[open] summary::after{content:"–"}
+details.faq p{margin:0 0 14px;font-size:13px;color:#9db2c7}
+
+/* ---------- 企业动态 ---------- */
+.news-list{display:grid;gap:10px}
+.news{
+  display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:14px;align-items:center;
+  background:#0b1826;border:1px solid var(--line);border-radius:12px;padding:12px 16px;
+}
+.news .date{font-size:12px;color:var(--glow);letter-spacing:.04em;font-weight:700}
+.news h4{margin:0 0 2px;font-size:14px;color:#e6eef7}
+.news p{margin:0;font-size:12px;color:var(--muted)}
+.news .btn{flex:none}
+
+/* ---------- 合作 ---------- */
+.partner-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.partner{
+  aspect-ratio:16/7;border:1px dashed var(--line);border-radius:12px;
+  display:grid;place-items:center;font-size:13px;color:#8fa4bb;letter-spacing:.1em;
+  background:rgba(11,24,38,.6);transition:border-color .2s,color .2s;
+}
+.partner:hover{border-color:var(--glow);color:#dbe8f5}
+
+/* ---------- 投稿 ---------- */
+.submit-box{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;
+  background:linear-gradient(120deg,#1a1020,#0b1826 60%);
+  border:1px solid rgba(255,61,61,.35);border-radius:16px;padding:26px 28px;
+}
+.submit-box h3{margin:0 0 6px;font-size:20px;color:#fff}
+.submit-box p{margin:0;font-size:13.5px;color:#a9bccf;max-width:60ch}
+
+/* ---------- 页脚 ---------- */
+.site-foot{background:#08121c;border-top:1px solid var(--line);padding:44px 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:28px}
+.foot-grid h4{font-size:13px;color:#fff;margin:0 0 12px;letter-spacing:.08em}
+.foot-grid p{font-size:12.5px;color:#8fa4bb;margin:0 0 8px}
+.foot-grid a{display:block;font-size:12.5px;color:#8fa4bb;padding:3px 0}
+.foot-grid a:hover{color:var(--gold)}
+.foot-bottom{
+  margin-top:30px;padding-top:18px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#71869b;
+}
+
+/* ---------- 回到顶部 / toast / 弹窗 ---------- */
+#toTop{
+  position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--ink-2);border:1px solid var(--line);color:#fff;font-size:16px;
+  display:none;place-items:center;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.5);
+}
+#toTop.on{display:grid}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#10202f;border:1px solid rgba(79,168,255,.5);color:#e6eef7;
+  padding:10px 20px;border-radius:999px;font-size:13px;z-index:120;opacity:0;
+  pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 14px 34px rgba(0,0,0,.55);
+}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(3,9,15,.72);display:none;
+  align-items:center;justify-content:center;z-index:110;padding:20px;
+}
+.modal.on{display:flex}
+.modal-card{
+  width:min(460px,96vw);background:#0d1b2a;border:1px solid var(--line);border-radius:16px;
+  padding:24px 24px 20px;box-shadow:0 30px 70px rgba(0,0,0,.65);
+}
+.modal-card h3{margin:0 0 10px;color:#fff;font-size:18px}
+.modal-card p{margin:0 0 14px;font-size:13.2px;color:#a9bccf}
+.modal-card textarea{
+  width:100%;min-height:92px;resize:vertical;background:#0a1622;border:1px solid var(--line);
+  border-radius:10px;color:#e6eef7;padding:10px 12px;font-family:inherit;font-size:13px;outline:none;
+}
+.modal-card textarea:focus{border-color:var(--glow)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-art .frame{aspect-ratio:16/10}
+  .hero-badge{left:12px;bottom:12px}
+  .focus-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partner-wall{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#0d1b2a;
+    border-bottom:1px solid var(--line);padding:10px 4vw 16px;flex-direction:column;gap:2px;
+  }
+  .nav.open{display:flex}
+  .burger{display:block}
+  .head-inner{position:relative;flex-wrap:wrap}
+  .head-tools{margin-left:auto}
+  .search input{width:132px}
+  .search input:focus{width:150px}
+  .hero{padding:30px 0 40px}
+  .stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .stat{padding:10px}
+  .stat b{font-size:19px}
+  .parse-grid,.author-grid,.review-grid,.faq-grid,.topic-grid{grid-template-columns:1fr}
+  .vrow{grid-template-columns:26px minmax(0,1fr);gap:10px}
+  .vrow .acts{grid-column:2;justify-content:flex-start}
+  .news{grid-template-columns:minmax(0,1fr);gap:6px}
+  .submit-box{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .mini{grid-template-columns:72px minmax(0,1fr)}
+  .review.long{grid-column:auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="announce">
+  <div class="wrap">
+    <span class="tag">官方发布</span>
+    <div class="rail"><span id="annRail">《捷德奥特曼》第24话「命运的十字路口」正片高清上线｜创作者挑战赛「我的光之形态」报名开启，上传作品参与投票</span></div>
+    <a class="more" href="#news">全部动态 ›</a>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top">
+      <span class="mark">捷</span>
+      <span><b>捷德奥特曼</b><small>ULTRA VIDEO</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#focus">焦点</a>
+      <a href="#videos">视频库</a>
+      <a href="#parse">关键词解析</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者</a>
+      <a href="#reviews">口碑</a>
+      <a href="#faq">帮助</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search">
+        <span class="ico">⌕</span>
+        <input id="searchInput" type="search" placeholder="搜索剧集 / 创作者" aria-label="站内搜索">
+        <div class="search-hint" id="searchHint"></div>
+      </div>
+      <button class="btn primary" id="submitBtn">投稿</button>
+      <button class="burger" id="burger" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- S2 品牌首屏 -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">官方网站 · 光之继承</span>
+      <h1>捷德奥特曼 <em>贝利亚之子</em> 的光之抉择</h1>
+      <p class="lead">作为国内专注特摄内容的视频品牌，我们以捷德奥特曼官方网站的形象持续运营，为创作者与粉丝搭建高品质、正版高清的内容生态。</p>
+      <p class="intro">捷德奥特曼企业简介：品牌深耕特摄垂直领域，围绕朝仓陆与捷德奥特曼的成长叙事，制作原创影像、人物访谈与幕后纪录。平台坚持正版片源与专业字幕，以社区共创为核心，汇聚两百余位内容创作者，形成从观看到创作、从收藏到讨论的完整内容生态。我们相信真实与温暖的力量，让每一次变身都被认真记录，也让每份热爱都被值得信赖地呈现。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#videos">观看精品内容</a>
+        <a class="btn ghost" href="#topics">进入专题企划</a>
+        <a class="btn ghost" href="#authors">认识创作者</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>860<i>+</i></b><span>正版高清剧集</span></div>
+        <div class="stat"><b>1.9<i>亿</i></b><span>累计播放量</span></div>
+        <div class="stat"><b>2.4<i>万</i></b><span>社区创作者</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="frame">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 600'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23071019'/%3E%3Cstop offset='0.55' stop-color='%23132036'/%3E%3Cstop offset='1' stop-color='%23220b16'/%3E%3C/linearGradient%3E%3ClinearGradient id='body' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23e8eef6'/%3E%3Cstop offset='1' stop-color='%237b8ea3'/%3E%3C/linearGradient%3E%3CradialGradient id='eye' cx='0.5' cy='0.5' r='0.5'%3E%3Cstop offset='0' stop-color='%23ffe066'/%3E%3Cstop offset='1' stop-color='%23ff8a00'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='480' height='600' fill='url(%23bg)'/%3E%3Cg opacity='0.55'%3E%3Ccircle cx='240' cy='150' r='118' fill='none' stroke='%234fa8ff' stroke-width='1.4'/%3E%3Ccircle cx='240' cy='150' r='150' fill='none' stroke='%234fa8ff' stroke-width='0.7' stroke-dasharray='5 9'/%3E%3Ccircle cx='240' cy='150' r='86' fill='none' stroke='%23ff3d3d' stroke-width='1'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M240 196l22 52 56 6-42 38 13 56-49-27-49 27 13-56-42-38 56-6z' fill='%23ff3d3d' opacity='0.85'/%3E%3Ccircle cx='240' cy='150' r='26' fill='url(%23eye)'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M170 300c0-16 31-26 70-26s70 10 70 26l-14 150c0 22-25 34-56 34s-56-12-56-34z' fill='url(%23body)' opacity='0.9'/%3E%3Cpath d='M196 300l44 44 44-44 10 96-54 26-54-26z' fill='%23ff3d3d' opacity='0.9'/%3E%3Cpath d='M240 344l-26 100h52z' fill='%23ffe066' opacity='0.65'/%3E%3C/g%3E%3Cg stroke='%234fa8ff' stroke-width='1.2' opacity='0.5'%3E%3Cpath d='M70 470h340'/%3E%3Cpath d='M100 500h280' stroke-dasharray='6 8'/%3E%3C/g%3E%3Ctext x='240' y='560' text-anchor='middle' font-family='sans-serif' font-size='16' fill='%23c9d6e5' letter-spacing='8'%3EGEED ULTRA%3C/text%3E%3C/svg%3E" alt="捷德奥特曼官方网站首屏主视觉：红银装甲与蓝色光轮构成的光之战士剪影" width="480" height="600">
+      </div>
+      <div class="hero-badge">
+        <span class="dot"></span>
+        <span><small>正在热播</small><b>第24话 · 命运的十字路口</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 焦点内容 -->
+<section class="section" id="focus">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">FOCUS CONTENT</p>
+        <h2>捷德奥特曼<span>焦点推荐</span></h2>
+        <p>由官方编辑部与社区共同选出的本周精品内容，涵盖正片解读、角色访谈与幕后纪录，所有片源均为正版高清。</p>
+      </div>
+      <a class="btn small ghost" href="#videos">更多视频 ›</a>
+    </div>
+    <div class="focus-grid">
+      <article class="feature-card">
+        <div class="pic">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231a2b45'/%3E%3Cstop offset='1' stop-color='%23310d14'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23s)'/%3E%3Cg opacity='0.85'%3E%3Cpath d='M0 360L150 240l110 70 130-120 150 130 130-90 130 110v110H0z' fill='%230a1622'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='600' cy='120' r='54' fill='%23ffe066' opacity='0.9'/%3E%3Ccircle cx='600' cy='120' r='80' fill='none' stroke='%23ffe066' stroke-width='1' opacity='0.4'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M300 380l60-160 60 160z' fill='%23ff3d3d' opacity='0.75'/%3E%3Cpath d='M330 380l30-90 30 90z' fill='%23ffe066' opacity='0.5'/%3E%3C/g%3E%3Cg stroke='%234fa8ff' stroke-width='1' opacity='0.35'%3E%3Cpath d='M60 60h200'/%3E%3Cpath d='M60 80h120'/%3E%3C/g%3E%3C/svg%3E" alt="焦点视频封面：城市剪影中光之巨人与晶石能量对峙的场景" width="800" height="450">
+          <div class="tagline"><span class="chip red">本周焦点</span><span class="chip">正片解读</span><span class="chip">高清</span></div>
+          <span class="play" aria-hidden="true">▶</span>
+        </div>
+        <div class="feature-body">
+          <h3>贝利亚之子如何选择光：捷德奥特曼24话深度解析</h3>
+          <p>从朝仓陆的心理线索出发，拆解本话三次变身背后的叙事节奏，附官方分镜对照与主创访谈片段，帮助观众读懂「血统不能决定命运」这一核心命题。</p>
+          <div class="meta">
+            <span>作者 <b>光之解说所</b></span><span>播放 <b>128.6万</b></span><span>点赞 <b>9.4万</b></span><span>收藏 <b>3.1万</b></span>
+          </div>
+          <div class="ops">
+            <button class="op" data-like>♡ 点赞 <b>94012</b></button>
+            <button class="op" data-save>☆ 收藏</button>
+            <button class="op" data-review>✎ 评论</button>
+            <button class="op" data-copy>⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+      <div class="focus-list">
+        <article class="mini">
+          <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' fill='%2312283d'/%3E%3Ccircle cx='80' cy='66' r='30' fill='%23ff3d3d' opacity='0.8'/%3E%3Ccircle cx='80' cy='66' r='16' fill='%23ffe066'/%3E%3Cpath d='M40 142c8-30 24-44 40-44s32 14 40 44z' fill='%23c9d6e5' opacity='0.75'/%3E%3C/svg%3E" alt="迷你卡封面：朝仓陆的人物插画头像" width="160" height="160"></div>
+          <div>
+            <h4>人物访谈｜朝仓陆的十年：从少年到光的继承者</h4>
+            <p>创作者与青年演员对谈，聊成长、家庭与选择。</p>
+          </div>
+        </article>
+        <article class="mini">
+          <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' fill='%230d1f2b'/%3E%3Cg stroke='%234fa8ff' stroke-width='2' fill='none' opacity='0.85'%3E%3Crect x='40' y='48' width='80' height='60' rx='8'/%3E%3Cpath d='M64 78l18 12 22-16'/%3E%3C/g%3E%3Cpath d='M52 124h56' stroke='%23ffe066' stroke-width='3'/%3E%3C/svg%3E" alt="迷你卡封面：剪辑时间线图标示意幕后制作流程" width="160" height="160"></div>
+          <div>
+            <h4>创作幕后｜特效组的两周：如何做出赛刚的爆裂光效</h4>
+            <p>CG 合成到实拍对位，完整归档流程首次公开。</p>
+          </div>
+        </article>
+        <article class="mini">
+          <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' fill='%23241226'/%3E%3Ccircle cx='80' cy='80' r='46' fill='none' stroke='%23ff6b6b' stroke-width='2'/%3E%3Ccircle cx='80' cy='80' r='28' fill='none' stroke='%23ffe066' stroke-width='2' stroke-dasharray='4 6'/%3E%3Ccircle cx='80' cy='80' r='9' fill='%23ffe066'/%3E%3C/svg%3E" alt="迷你卡封面：同心圆能量环与光点构成的形态演变图标" width="160" height="160"></div>
+          <div>
+            <h4>干货教程｜五种形态的变身动作拆解与拍摄攻略</h4>
+            <p>机位、光线与节奏，创作者实操经验分享。</p>
+          </div>
+        </article>
+        <article class="mini">
+          <div class="thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' fill='%23101f18'/%3E%3Cpath d='M30 120l30-60 20 34 18-26 32 52z' fill='%2346c07a' opacity='0.8'/%3E%3Ccircle cx='112' cy='44' r='14' fill='%23ffe066'/%3E%3C/svg%3E" alt="迷你卡封面：山峦与朝阳构成的旅行探索插画" width="160" height="160"></div>
+          <div>
+            <h4>城市探索｜取景地巡礼：那些出现在捷德奥特曼里的街道</h4>
+            <p>从河岸到旧车站，粉丝实地记录的拍摄地图。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 视频库 -->
+<section class="section" id="videos">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">VIDEO LIBRARY</p>
+        <h2>捷德奥特曼<span>视频库</span></h2>
+        <p>文字索引式片单，按更新顺序排列。每项均标注作者、标签与互动数据，支持点赞、收藏与讨论。</p>
+      </div>
+      <button class="btn small ghost" id="filterToggle">只看正片</button>
+    </div>
+    <div class="vlist" id="videoList">
+      <div class="vrow" data-type="main">
+        <span class="idx">01</span>
+        <div class="t">
+          <h4>《捷德奥特曼》第24话 命运的十字路口</h4>
+          <p>朝仓陆在废墟中做出选择，一次变身改写整条故事线。</p>
+          <div class="m"><span>#正片</span><span>官方频道</span><span>播放 312.4万</span><span>点赞 24.1万</span><span>收藏 8.6万</span></div>
+        </div>
+        <div class="acts">
+          <button class="op" data-like>♡ <b>241066</b></button>
+          <button class="op" data-save>☆</button>
+        </div>
+      </div>
+      <div class="vrow" data-type="main">
+        <span class="idx">02</span>
+        <div class="t">
+          <h4>《捷德奥特曼》第23话 被遗忘的约定</h4>
+          <p>旧友重逢，一句未说完的承诺成为本话最动人的伏笔。</p>
+          <div class="m"><span>#正片</span><span>官方频道</span><span>播放 286.7万</span><span>点赞 19.8万</span><span>收藏 7.2万</span></div>
+        </div>
+        <div class="acts">
+          <button class="op" data-like>♡ <b>198342</b></button>
+          <button class="op" data-save>☆</button>
+        </div>
+      </div>
+      <div class="vrow" data-type="extra">
+        <span class="idx">03</span>
+        <div class="t">
+          <h4>深度测评｜捷德奥特曼可动模型全形态横评</h4>
+          <p>五款形态关节、涂装与配件的横向对照，附选购建议。</p>
+          <div class="m"><span>#测评</span><span>星云手办室</span><span>播放 96.3万</span><span>点赞 6.7万</span><span>收藏 2.9万</span></div>
+        </div>
+        <div class="acts">
+          <button class="op" data-like>♡ <b>67120</b></button>
+          <button class="op" data-save>☆</button>
+        </div>
+      </div>
+      <div class="vrow" data-type="extra">
+        <span class="idx">04</span>
+        <div class="t">
+          <h4>知识科普｜光之国世界观时间线一次讲清</h4>
+          <p>从光之国起源到捷德世代，用一条时间轴串起关键事件。</p>
+          <div class="m"><span>#科普</span><span>宇宙档案员</span><span>播放 154.2万</span><span>点赞 12.3万</span><span>收藏 5.4万</span></div>
+        </div>
+        <div class="acts">
+          <button class="op" data-like>♡ <b>123480</b></button>
+          <button class="op" data-save>☆</button>
+        </div>
+      </div>
+      <div class="vrow" data-type="extra">
+        <span class="idx">05</span>
+        <div class="t">
+          <h4>创作幕后｜配乐录制的七十二小时</h4>
+          <p>主题曲从 demo 到成片，音乐团队讲述情绪曲线的设计。</p>
+          <div class="m"><span>#幕后</span><span>声场记录者</span><span>播放 62.8万</span><span>点赞 4.4万</span><span>收藏 1.8万</span></div>
+        </div>
+        <div class="acts">
+          <button class="op" data-like>♡ <b>44310</b></button>
+          <button class="op" data-save>☆</button>
+        </div>
+      </div>
+      <div class="vrow" data-type="extra">
+        <span class="idx">06</span>
+        <div class="t">
+          <h4>城市探索｜取景地巡礼：关东近郊的七处实景</h4>
+          <p>粉丝自制的拍摄地图，含交通、光线与最佳拍摄时段。</p>
+          <div class="m"><span>#旅行见闻</span><span>慢行拍摄组</span><span>播放 48.9万</span><span>点赞 3.6万</span><span>收藏 2.2万</span></div>
+        </div>
+        <div class="acts">
+          <button class="op" data-like>♡ <b>36520</b></button>
+          <button class="op" data-save>☆</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 关键词解析 -->
+<section class="section" id="parse">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">INTERPRETATION</p>
+        <h2>捷德奥特曼<span>关键词深度解析</span></h2>
+        <p>为什么这个角色能持续吸引观众？我们以官网编辑部的视角，从设定、叙事与社区三个层面展开解读。</p>
+      </div>
+    </div>
+    <div class="parse-grid">
+      <div class="parse-card">
+        <h3>设定解析：血统与选择的双重命题</h3>
+        <p>捷德奥特曼的核心设定并不复杂，却在特摄史上留下了很深的印记：他是贝利亚奥特曼的儿子，天生背负着黑暗血统的标签。这个设定让整部作品从一开始就带着张力——观众知道主角的父亲是整个宇宙最危险的存在，而主角却必须反复证明自己不属于那一边。品牌在整理官方资料时发现，这一设定被主创反复强调为「不是宿命，而是考验」，因此每一次变身都不是简单的能力展示，而是角色对自我的再次确认。</p>
+        <p>从视觉设计看，捷德奥特曼的装甲融合了红、银、黑三色，红色代表继承自父系的力量，银白象征光之国的秩序，黑色则像一道始终没有消散的阴影。这种配色不是随意为之，而是把角色的内在矛盾直接穿在了身上。官网在角色图鉴中为每一套装甲单独建立了档案，标注出场集数、能力变化与设计说明，方便观众按需查阅。</p>
+      </div>
+      <div class="parse-card">
+        <h3>叙事解析：单元剧中的成长曲线</h3>
+        <p>捷德奥特曼采用单元剧与主线交织的结构，每两到三话推进一次主线冲突，其余篇幅用于刻画朝仓陆的日常。这种节奏让角色成长显得可信：他不是某一话突然顿悟，而是在便利店值夜班、和朋友吃拉面、处理琐碎矛盾的过程中，一点点理解「守护」到底意味着什么。平台在制作剧集解读专题时，特意把每话的成长节点做成时间线，观众可以清楚看到主角在哪些细节里发生了变化。</p>
+        <p>值得注意的是，作品对反派的处理相当克制。贝利亚并没有被简单塑造成纯粹的恶，而是被赋予了执念与失落。这种处理让父子对峙的戏份拥有超越年龄层的重量，也解释了为什么这部作品能同时吸引青少年观众和已经工作多年的老粉丝。官网的深度解析栏目因此长期保留一个「反派视角」板块，用创作者投稿的方式补充不同解读。</p>
+      </div>
+      <div class="parse-card parse-wide">
+        <h3>社区解析：从观看者到创作者的身份转变</h3>
+        <p>一个内容品牌能否持续运营，关键不在首播热度，而在社区是否愿意留下来创作。捷德奥特曼的粉丝群体有一个显著特征：他们不只讨论剧情，还大量参与二次创作——模型改造、剪辑混剪、变身动作翻拍、取景地打卡、甚至自制的配乐改编。平台从三年前开始系统性地收录这些作品，建立了带有明确标签的创作者档案，并为优质投稿提供官方推荐位。这一机制让社区形成了正向循环：新人看到自己的作品被看见，就更愿意持续上传；老创作者则因为稳定的曝光获得成就感，进而参与官方企划的共创。</p>
+        <p>在内容品质上，我们坚持三条底线：正版片源、专业字幕、清晰署名。所有引用正片画面的二创作品，都会在页面标注素材来源与授权范围，避免版权争议；字幕组与翻译志愿者则在片尾获得正式致谢。这些做法看起来琐碎，却是品牌口碑的基石。也正是因为长期坚持，平台才能在特摄这一垂直领域保持行业领先的位置，成为许多用户首选的观看与创作入口。我们始终认为，内容生态的价值不在于单条视频的播放量，而在于创作者是否愿意把这里当作长期的家。</p>
+        <p>面向未来，官网将继续以「真实、温暖、有力量」为内容标准，扩大原创企划的比重，开放更多共创名额，并持续完善投稿、投票与比赛机制。无论你是刚看完第一话的新观众，还是已经收藏了整套模型的老朋友，都欢迎在这里留下属于你的那一份记录。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 专题企划 -->
+<section class="section" id="topics">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">SERIES &amp; PLANNING</p>
+        <h2>捷德奥特曼<span>专题企划</span></h2>
+        <p>由官方发起、社区共创的长期企划。每个专题持续更新，欢迎报名参与或上传作品。</p>
+      </div>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <div class="cover"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%2314263a'/%3E%3Cg fill='none' stroke='%234fa8ff' stroke-width='2' opacity='0.8'%3E%3Cpath d='M0 200c60-70 120-70 200 0s140 70 200 0'/%3E%3Cpath d='M0 220c60-70 120-70 200 0s140 70 200 0' stroke-dasharray='7 9'/%3E%3C/g%3E%3Ccircle cx='310' cy='66' r='34' fill='%23ffe066' opacity='0.9'/%3E%3Ctext x='30' y='60' font-family='sans-serif' font-size='22' fill='%23ffffff' letter-spacing='4'%3E光之轨迹%3C/text%3E%3C/svg%3E" alt="专题封面：光之轨迹，蓝色波纹与金色光球构成的企划主视觉" width="400" height="250"></div>
+        <div class="tb">
+          <div class="status">更新中 · 已上线 12 期</div>
+          <h3>「光之轨迹」角色档案计划</h3>
+          <p>为每个重要角色建立完整档案，含设定、出场与技术细节。</p>
+          <ul>
+            <li>第12期：赛刚的光线设计演变</li>
+            <li>第11期：朝仓陆的随身道具清单</li>
+            <li>第10期：地下基地场景搭建纪录</li>
+          </ul>
+        </div>
+      </article>
+      <article class="topic">
+        <div class="cover"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%2321101a'/%3E%3Cg%3E%3Crect x='40' y='60' width='90' height='130' rx='10' fill='%23ff3d3d' opacity='0.85'/%3E%3Crect x='155' y='40' width='90' height='150' rx='10' fill='%23ffe066' opacity='0.75'/%3E%3Crect x='270' y='80' width='90' height='110' rx='10' fill='%234fa8ff' opacity='0.8'/%3E%3C/g%3E%3Ctext x='40' y='228' font-family='sans-serif' font-size='18' fill='%23ffffff' letter-spacing='3'%3E形态挑战赛%3C/text%3E%3C/svg%3E" alt="专题封面：三色方块代表不同形态的创作者挑战赛海报" width="400" height="250"></div>
+        <div class="tb">
+          <div class="status">报名中 · 截止 12 月 20 日</div>
+          <h3>「我的光之形态」创作者挑战赛</h3>
+          <p>上传你的变身翻拍、模型改造或混剪作品，参与公开投票。</p>
+          <ul>
+            <li>赛道一：变身动作翻拍</li>
+            <li>赛道二：模型与手作改造</li>
+            <li>赛道三：剧情向混剪短片</li>
+          </ul>
+        </div>
+      </article>
+      <article class="topic">
+        <div class="cover"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%230f1f18'/%3E%3Cg stroke='%2346c07a' stroke-width='2' fill='none' opacity='0.85'%3E%3Ccircle cx='120' cy='120' r='60'/%3E%3Ccircle cx='200' cy='120' r='60'/%3E%3Ccircle cx='280' cy='120' r='60'/%3E%3C/g%3E%3Ctext x='30' y='40' font-family='sans-serif' font-size='18' fill='%23c9d6e5' letter-spacing='3'%3E幕后纪录%3C/text%3E%3C/svg%3E" alt="专题封面：三个相交圆环象征幕后团队协作的纪录企划" width="400' height='250"></div>
+        <div class="tb">
+          <div class="status">已完结 · 共 8 集</div>
+          <h3>「幕后纪录」制作全流程</h3>
+          <p>从剧本围读到特效合成，完整记录一话内容的诞生过程。</p>
+          <ul>
+            <li>第八集：终混与交付</li>
+            <li>第七集：动作捕捉现场</li>
+            <li>第六集：美术组的道具仓库</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S5 创作者矩阵 -->
+<section class="section" id="authors">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">CREATORS</p>
+        <h2>捷德奥特曼<span>创作者矩阵</span></h2>
+        <p>他们是内容生态的中坚力量。点击昵称可查看档案，欢迎关注与互动。</p>
+      </div>
+    </div>
+    <div class="author-grid">
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#ffe066,#ff9f1c)">光</div>
+        <div>
+          <h3 data-author="光之解说所">光之解说所</h3>
+          <div class="role">剧集解读 · 深度分析</div>
+          <div class="nums"><span>作品 <b>186</b></span><span>粉丝 <b>42.7万</b></span></div>
+          <p>专注捷德奥特曼剧情与设定解析六年，擅长把零散的伏笔串成完整脉络。每期视频坚持逐帧对照分镜，解说节奏克制不剧透。希望帮助新观众在没有门槛的情况下读懂这个关于选择与成长的故事。</p>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#4fa8ff,#27e0c0)">星</div>
+        <div>
+          <h3 data-author="星云手办室">星云手办室</h3>
+          <div class="role">模型测评 · 手作改造</div>
+          <div class="nums"><span>作品 <b>243</b></span><span>粉丝 <b>31.5万</b></span></div>
+          <p>模型测评与改造工作室，主理人有十年涂装经验。坚持以实拍对比代替口播结论，每期附完整工具清单与失败案例。团队最常说的一句话是：好的模型需要耐心，而不是滤镜。</p>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#ff6b6b,#c92323)">宇</div>
+        <div>
+          <h3 data-author="宇宙档案员">宇宙档案员</h3>
+          <div class="role">世界观科普 · 时间线整理</div>
+          <div class="nums"><span>作品 <b>124</b></span><span>粉丝 <b>26.8万</b></span></div>
+          <p>独立研究者，长期整理光之国相关的时间线与设定资料。习惯用图表和索引代替冗长叙述，所有结论均标注出处。希望观众看完之后能自己去查证，而不是记住一个结论。</p>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#c9d6e5,#8fa4bb)">声</div>
+        <div>
+          <h3 data-author="声场记录者">声场记录者</h3>
+          <div class="role">音乐幕后 · 音效设计</div>
+          <div class="nums"><span>作品 <b>97</b></span><span>粉丝 <b>18.2万</b></span></div>
+          <p>音频制作人，负责多部特摄短片的声音设计。喜欢记录创作中的琐碎决定：一个音效为什么选这一版，一段配乐为何删掉第十八小节。更新不快，但每期都写得足够诚实。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S6 用户评价 -->
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">REVIEWS</p>
+        <h2>捷德奥特曼<span>社区口碑</span></h2>
+        <p>来自观众与创作者的真实反馈，内容未经修饰，仅做格式整理。</p>
+      </div>
+    </div>
+    <div class="review-grid">
+      <div class="review">
+        <div class="who"><span class="dot" style="background:#ffe066">林</span><b>林间散步</b><span>2026-11-28</span></div>
+        <p>追了三个月，第一次看到把角色成长讲得这么细的解读。第24话那期我反复看了两遍，尤其是父子对峙那段的分析，说到心里去了。</p>
+      </div>
+      <div class="review">
+        <div class="who"><span class="dot" style="background:#4fa8ff">A</span><b>阿岚不吃香菜</b><span>2026-11-25</span></div>
+        <p>模型测评做得很实在，连失败案例都放出来，这点很加分。就是希望能多出一些新手的入门工具清单，涂装入坑有点门槛。</p>
+      </div>
+      <div class="review">
+        <div class="who"><span class="dot" style="background:#46c07a">m</span><b>moon_9</b><span>2026-11-22</span></div>
+        <p>投稿流程比想象中顺畅，审核也很明确地告诉我哪里需要调整字幕。作为第一次投稿的创作者，感觉被认真对待了。</p>
+      </div>
+      <div class="review">
+        <div class="who"><span class="dot" style="background:#ff6b6b">三</span><b>三号机库</b><span>2026-11-19</span></div>
+        <p>世界观整理太需要了，之前自己看总是记混时间线，现在有图有出处，查起来方便很多。唯一的问题是有些页面加载稍慢，希望优化一下。</p>
+      </div>
+      <div class="review long">
+        <div class="who"><span class="dot" style="background:#c9d6e5">陈</span><b>陈小满</b><span>2026-11-16 · 长评</span></div>
+        <p class="stars">★★★★★</p>
+        <p>作为从十年前就开始关注这个系列的老观众，我最欣赏这个平台的一点是：它没有把粉丝当成纯粹的流量。正片片源清晰、字幕专业，二创作品有清晰的署名和授权说明，创作者档案也不是随便堆几个数据。这些东西做起来很麻烦，但正因为有人愿意做，社区才像一个真正的地方，而不是一个看完就走的页面。希望「光之轨迹」计划能一直更下去。</p>
+      </div>
+      <div class="review">
+        <div class="who"><span class="dot" style="background:#ff9f1c">橙</span><b>橙子汽水</b><span>2026-11-14</span></div>
+        <p>孩子特别喜欢看变身动作拆解那期，跟着练了好几天。内容干净，没有乱七八糟的广告，家长比较放心。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 企业动态 -->
+<section class="section" id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">BRAND NEWS</p>
+        <h2>捷德奥特曼<span>企业动态</span></h2>
+        <p>官方发布的内容更新与品牌资讯，持续运营中。</p>
+      </div>
+    </div>
+    <div class="news-list">
+      <div class="news">
+        <span class="date">12 / 01</span>
+        <div><h4>第24话正片高清上线</h4><p>同步更新官方分镜对照资料，创作者可申请引用授权。</p></div>
+        <button class="btn small ghost" data-open="news">查看</button>
+      </div>
+      <div class="news">
+        <span class="date">11 / 27</span>
+        <div><h4>「我的光之形态」挑战赛开启报名</h4><p>三个赛道同步开放，投票通道将于 12 月 8 日启动。</p></div>
+        <button class="btn small ghost" data-open="news">查看</button>
+      </div>
+      <div class="news">
+        <span class="date">11 / 20</span>
+        <div><h4>创作者档案页升级</h4><p>新增作品标签筛选与授权范围说明，支持一键复制引用信息。</p></div>
+        <button class="btn small ghost" data-open="news">查看</button>
+      </div>
+      <div class="news">
+        <span class="date">11 / 12</span>
+        <div><h4>「幕后纪录」专题完结</h4><p>八集全流程纪录已归档，配套工具清单开放下载。</p></div>
+        <button class="btn small ghost" data-open="news">查看</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 合作 + FAQ + 投稿 -->
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">SUPPORT</p>
+        <h2>捷德奥特曼<span>合作与帮助</span></h2>
+        <p>合作品牌、常见问题与投稿入口，一站解决。</p>
+      </div>
+    </div>
+
+    <div class="partner-wall" style="margin-bottom:30px">
+      <div class="partner">影像器材伙伴</div>
+      <div class="partner">模型制造伙伴</div>
+      <div class="partner">城市放映空间</div>
+      <div class="partner">青年影像基金</div>
+    </div>
+
+    <div class="faq-grid">
+      <details class="faq" open>
+        <summary>平台的正片片源是否为正版授权？</summary>
+        <p>是。站内标注「正片」的内容均由官方渠道提供，画面与字幕经过专业校对。二创作品引用正片素材时，会在页面注明授权范围与素材来源。</p>
+      </details>
+      <details class="faq">
+        <summary>如何参加「我的光之形态」挑战赛？</summary>
+        <p>在投稿入口提交作品链接与简介，选择对应赛道即可。三个赛道分别为变身动作翻拍、模型与手作改造、剧情向混剪短片，每人最多投稿两件作品。</p>
+      </details>
+      <details class="faq">
+        <summary>投稿的作品会经过什么审核？</summary>
+        <p>审核主要看三点：内容是否原创、素材引用是否注明来源、字幕与画面是否符合基本规范。审核结果通常在三个工作日内给出，并附具体修改建议。</p>
+      </details>
+      <details class="faq">
+        <summary>创作者档案的数据多久更新一次？</summary>
+        <p>播放、点赞与收藏数据每日同步，粉丝数每周更新一次。作品标签由创作者自行维护，官方会在收录时做一次基础校对。</p>
+      </details>
+      <details class="faq">
+        <summary>可以申请引用正片画面做二创吗？</summary>
+        <p>可以。请在投稿时勾选引用申请，说明使用片段与用途。用于非商业二创的申请通常会被通过，商业用途需另行联系。</p>
+      </details>
+      <details class="faq">
+        <summary>发现内容标注错误怎么办？</summary>
+        <p>可在对应页面点击反馈按钮提交说明，编辑部会在核实后更正，并在页面留下修订记录。我们更希望被指出问题，而不是让错误一直留着。</p>
+      </details>
+    </div>
+
+    <div class="submit-box" style="margin-top:30px">
+      <div>
+        <h3>把你的光上传上来</h3>
+        <p>无论是一次变身翻拍、一段模型改造记录，还是一篇认真的剧情解读，都欢迎投递。优秀作品将获得官方推荐位与专题收录机会。</p>
+      </div>
+      <button class="btn primary" id="submitBtn2">立即投稿</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>捷德奥特曼 · 官方网站</h4>
+        <p>专注特摄内容的视频品牌平台，以原创、正版、高清为内容标准，深耕垂直领域，为创作者与企业搭建值得信赖的内容生态。</p>
+        <p>持续运营中 · 官方发布 · 精品内容</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">视频库</a>
+        <a href="#topics">专题企划</a>
+        <a href="#parse">关键词解析</a>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#reviews">社区口碑</a>
+        <a href="#faq">帮助与投稿</a>
+        <a href="#news">企业动态</a>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <a href="#top">品牌介绍</a>
+        <a href="#faq">合作联系</a>
+        <a href="#faq">版权说明</a>
+        <a href="#faq">用户协议</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 捷德奥特曼官方网站 · 版权所有 · 持续运营中</span>
+      <span>内容均为原创或已获授权 · 备案号：示例备案 00000000 号</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalDesc"></p>
+    <div id="modalExtra"></div>
+    <div class="modal-actions">
+      <button class="btn ghost" data-close>关闭</button>
+      <button class="btn primary" id="modalOk" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2000);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    nav.classList.toggle('open');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); }
+  });
+
+  /* 搜索前端反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var pool = [
+    '第24话 命运的十字路口', '光之轨迹 角色档案', '我的光之形态 挑战赛',
+    '贝利亚之子 深度解析', '模型全形态横评', '光之国时间线',
+    '取景地巡礼', '配乐录制的七十二小时', '朝仓陆人物访谈'
+  ];
+  function renderHint(kw){
+    var list = pool.filter(function(x){ return x.indexOf(kw) !== -1; });
+    if(kw === ''){ searchHint.classList.remove('on'); searchHint.innerHTML=''; return; }
+    searchHint.innerHTML = list.length
+      ? list.slice(0,5).map(function(x){ return '<div style="padding:6px 8px;border-radius:6px">' + x + '</div>'; }).join('')
+      : '<div style="padding:6px 8px;color:#8fa4bb">未找到相关内容，试试「第24话」</div>';
+    searchHint.classList.add('on');
+  }
+  searchInput.addEventListener('input', function(){ renderHint(this.value.trim()); });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      var kw = this.value.trim();
+      if(!kw){ toast('请输入搜索关键词'); return; }
+      toast('已为你定位相关内容：' + kw);
+      searchHint.classList.remove('on');
+      var target = document.getElementById('videos');
+      if(target){ target.scrollIntoView({behavior:'smooth'}); }
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')){ searchHint.classList.remove('on'); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var b = likeBtn.querySelector('b');
+      var n = b ? parseInt(b.textContent.replace(/,/g,''),10) : 0;
+      if(likeBtn.classList.contains('active')){
+        likeBtn.classList.remove('active');
+        likeBtn.firstChild.nodeValue = '♡ ';
+        if(b) b.textContent = (n-1).toLocaleString('en-US');
+        toast('已取消点赞');
+      }else{
+        likeBtn.classList.add('active');
+        likeBtn.firstChild.nodeValue = '♥ ';
+        if(b) b.textContent = (n+1).toLocaleString('en-US');
+        toast('感谢点赞，这份喜欢已被记录');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      saveBtn.classList.toggle('saved');
+      var on = saveBtn.classList.contains('saved');
+      saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏夹' : '已从收藏夹移除');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var url = 'https://example.com/jiedeo/watch/24';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可分享给同好'); }, function(){ toast('复制失败，请手动选择链接'); });
+      }else{
+        toast('当前环境不支持自动复制');
+      }
+      return;
+    }
+    var reviewBtn = e.target.closest('[data-review]');
+    if(reviewBtn){
+      openModal('参与讨论', '写下你对这期内容的看法，精选评论将在下期更新时展示。', true);
+      return;
+    }
+    var newsBtn = e.target.closest('[data-open="news"]');
+    if(newsBtn){
+      openModal('企业动态', '官方发布的更新资讯正在整理中，完整内容已同步至企业动态栏目，欢迎前往查看。', false);
+      return;
+    }
+    var authorEl = e.target.closest('[data-author]');
+    if(authorEl){
+      openModal(authorEl.getAttribute('data-author'), '该创作者档案包含擅长领域、作品数量、粉丝数据与完整简介，代表作已整理为片单，可在创作者矩阵中持续关注。', false);
+      return;
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalExtra = document.getElementById('modalExtra');
+  var modalOk = document.getElementById('modalOk');
+
+  function openModal(title, desc, withTextarea){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalExtra.innerHTML = withTextarea
+      ? '<textarea id="modalText" placeholder="输入你的评论…"></textarea>'
+      : '';
+    modal.classList.add('on');
+    if(withTextarea){
+      modalOk.textContent = '发布';
+      modalOk.dataset.action = 'send';
+    }else{
+      modalOk.textContent = '知道了';
+      modalOk.dataset.action = '';
+    }
+  }
+  function closeModal(){
+    modal.classList.remove('on');
+    modalExtra.innerHTML = '';
+  }
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.closest('[data-close]')){ closeModal(); }
+  });
+  modalOk.addEventListener('click', function(){
+    if(this.dataset.action === 'send'){
+      var ta = document.getElementById('modalText');
+      if(ta && ta.value.trim() === ''){ toast('评论内容不能为空'); return; }
+      closeModal();
+      toast('评论已提交，感谢你的参与');
+    }else{
+      closeModal();
+    }
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  /* 投稿入口 */
+  function openSubmit(){
+    openModal('投稿入口', '请准备作品链接与简介，选择对应赛道后提交。审核将在三个工作日内完成，通过后会收到通知。', true);
+  }
+  document.getElementById('submitBtn').addEventListener('click', openSubmit);
+  document.getElementById('submitBtn2').addEventListener('click', openSubmit);
+
+  /* 视频筛选 */
+  var filtered = false;
+  document.getElementById('filterToggle').addEventListener('click', function(){
+    filtered = !filtered;
+    this.textContent = filtered ? '显示全部' : '只看正片';
+    var rows = document.querySelectorAll('#videoList .vrow');
+    for(var i=0;i<rows.length;i++){
+      var isMain = rows[i].getAttribute('data-type') === 'main';
+      rows[i].style.display = (filtered && !isMain) ? 'none' : '';
+    }
+    toast(filtered ? '已筛选：仅显示正片' : '已显示全部内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('on', window.scrollY > 460);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 公告条滚动切换 */
+  var rail = document.getElementById('annRail');
+  var msgs = [
+    '《捷德奥特曼》第24话「命运的十字路口」正片高清上线｜创作者挑战赛「我的光之形态」报名开启，上传作品参与投票',
+    '「光之轨迹」角色档案计划更新至第12期：赛刚的光线设计演变｜官方分镜资料开放查阅',
+    '企业动态：创作者档案页升级，新增作品标签筛选与授权范围说明'
+  ];
+  var mi = 0;
+  setInterval(function(){
+    if(!rail) return;
+    mi = (mi + 1) % msgs.length;
+    rail.textContent = msgs[mi];
+  }, 6000);
+})();
+</script>
+</body>
+          </html>
